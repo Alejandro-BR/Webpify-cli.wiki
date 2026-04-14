@@ -188,27 +188,6 @@ webpify --input "./photos/2023" --output "./dist/photos/2023"
 webpify --auto --output "./public/images/webp"
 ```
 
-**Directory structure:**
-```bash
-# Before conversion
-├── images/
-│   ├── photo1.jpg
-│   ├── photo2.png
-│   └── subfolder/
-│       └── photo3.jpg
-
-# Run conversion
-webpify --input "./images" --output "./web-images"
-
-# After conversion
-web-images/
-├── photo1.webp
-├── photo2.webp
-└── subfolder/
-    └── photo3.webp
-```
-
-
 
 ## 🚀 Advanced Usage
 

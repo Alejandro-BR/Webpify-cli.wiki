@@ -183,26 +183,6 @@ webpify --input "./fotos/2023" --output "./dist/fotos/2023"
 webpify --auto --output "./public/imagenes/webp"
 ```
 
-**Estructura de directorio:**
-```bash
-# Antes de conversión
-├── imagenes/
-│   ├── foto1.jpg
-│   ├── foto2.png
-│   └── subcarpeta/
-│       └── foto3.jpg
-
-# Ejecutar conversión
-webpify --input "./imagenes" --output "./imagenes-web"
-
-# Después de conversión
-imagenes-web/
-├── foto1.webp
-├── foto2.webp
-└── subcarpeta/
-    └── foto3.webp
-```
-
 
 ## 🚀 Uso Avanzado
 
