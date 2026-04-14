@@ -19,12 +19,6 @@ Run Webpify without any flags to enter interactive mode:
 webpify
 ```
 
-Interactive mode provides a user-friendly menu where you can:
-- Browse and select source folders
-- Choose output destination
-- Configure conversion options
-- Monitor conversion progress
-
 > **Note:** Interactive mode is not available in Docker. Use `--auto` or `--input` instead.
 
 

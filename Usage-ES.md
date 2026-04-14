@@ -18,12 +18,6 @@ Ejecuta Webpify sin espacios para entrar en modo interactivo:
 webpify
 ```
 
-El modo interactivo proporciona un menú amigable donde puedes:
-- Buscar y seleccionar carpetas de origen
-- Elegir destino de salida
-- Configurar opciones de conversión
-- Monitorear el progreso de conversión
-
 > **Nota:** El modo interactivo no está disponible en Docker. Usa `--auto` o `--input` en su lugar.
 
 
