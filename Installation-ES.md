@@ -78,8 +78,6 @@ npx webpify
 
 Webpify está disponible como una imagen de Docker para flujos de trabajo automatizados, pipelines CI/CD y entornos containerizados.
 
-### Insignias de Docker
-
 ![Docker Version](https://img.shields.io/docker/v/alejandrobr/webpify/latest)
 ![Docker Pulls](https://img.shields.io/docker/pulls/alejandrobr/webpify)
 ![Docker Stars](https://img.shields.io/docker/stars/alejandrobr/webpify)
