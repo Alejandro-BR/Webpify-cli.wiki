@@ -8,8 +8,8 @@
 ---
 
 ## 🇪🇸 Español
-- [🏠 Home](Home-ES)
-- [📦 Installation](Installation-ES)
-- [🚀 Usage](Usage-ES)
+- [🏠 Inicio](Home-ES)
+- [📦 Instalación](Installation-ES)
+- [🚀 Uso](Usage-ES)
 - [🐳 Docker](Docker-ES)
 - [📝 Changelog](Changelog-ES)
