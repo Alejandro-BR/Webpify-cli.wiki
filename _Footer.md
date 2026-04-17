@@ -1,0 +1,1 @@
+[npm](https://www.npmjs.com/package/webpify-cli) · [GitHub](https://github.com/Alejandro-BR/Webpify-cli) · [Docker Hub](https://hub.docker.com/r/alejandrobr/webpify) · MIT License © 2025-2026 [Alejandro-BR](https://github.com/Alejandro-BR)
