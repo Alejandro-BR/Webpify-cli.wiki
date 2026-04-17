@@ -19,7 +19,7 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.
 
 ---
 
-## [2.0.2] - 2026-XX-XX
+## [2.0.2] - 2026-04-17
 
 ### Añadido
 - `CHANGELOG.md`
