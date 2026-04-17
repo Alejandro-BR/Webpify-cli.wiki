@@ -5,8 +5,6 @@
 - [🐳 Docker](Docker)
 - [📝 Changelog](Changelog)
 
----
-
 ## 🇪🇸 Español
 - [🏠 Inicio](Home-ES)
 - [📦 Instalación](Installation-ES)
