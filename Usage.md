@@ -252,7 +252,7 @@ webpify --input C:\absolute\windows\path  # Platform-specific
 
 ```bash
 # Good: Clear intent, easy to debug
-webpify --input "./source/images" --output "./dist/images" --auto
+webpify --input "./source/images" --output "./dist/images"
 
 # With error handling
 webpify --auto --output "./dist/images" && echo "✅ Success" || echo "❌ Failed"
