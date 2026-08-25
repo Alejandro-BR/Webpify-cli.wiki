@@ -245,7 +245,7 @@ webpify --input C:\ruta\absoluta\windows  # Específico de plataforma
 
 ```bash
 # Bueno: Intención clara, fácil de depurar
-webpify --input "./source/imagenes" --output "./dist/imagenes" --auto
+webpify --input "./source/imagenes" --output "./dist/imagenes"
 
 # Con manejo de errores
 webpify --auto --output "./dist/imagenes" && echo "✅ Éxito" || echo "❌ Falló"
